@@ -83,6 +83,15 @@ Confira: o preço é R$ 14. Se faltar informação, me pergunte antes.</code></p
 // Notícia: só com fonte aberta e conferida. Guarde a data em que foi conferida em `data`.
 exports.noticias = [
   {
+    slug: 'escola-da-nuvem-curso-ia-gratuito', data: '2026-12-30', assunto: 'Cursos grátis', titulo: 'Escola da Nuvem recebe inscrições para curso gratuito e on-line de IA',
+    resumo: 'São 60 horas, para maiores de 18 anos com renda de até R$ 3.000 por pessoa da família. A data da próxima turma ainda não saiu.',
+    corpo: `<p>A Escola da Nuvem, organização sem fins lucrativos, está com inscrições abertas para o AWS AI Practitioner, curso gratuito sobre inteligência artificial nos serviços da Amazon. São 24 horas de aulas ao vivo, duas vezes por semana, das 19h às 22h, e 36 horas de videoaulas.</p>
+<h2>Quem pode</h2><p>Quem tem 18 anos ou mais, mora em qualquer cidade do Brasil, tem renda de até R$ 3.000 por pessoa da família e concluiu o ensino médio ou conclui neste ano. Também é preciso ter computador com internet.</p>
+<h2>Antes de se inscrever</h2><p>O curso não é para quem está começando do zero: a escola pede conhecimentos básicos de computação em nuvem para acompanhar as aulas. Programação não é exigida. A inscrição não garante vaga, e as datas da próxima turma ainda serão divulgadas.</p>
+<h2>O que é pago</h2><p>O curso não tem custo, e a escola avisa que não se deve aceitar pedido de pagamento para ser aluno. O exame oficial da Amazon, para o qual o curso prepara, é cobrado à parte: US$ 100, segundo o portal Baguete.</p>`,
+    fontes: [['Escola da Nuvem: página do curso', 'https://mkt.escoladanuvem.org/cursos/ia-practitioner'], ['Baguete: Escola da Nuvem tem curso grátis', 'https://www.baguete.com.br/noticias/escola-da-nuvem-tem-curso-gratis-de-aws-ai-practitioner']],
+  },
+  {
     slug: 'claude-5-6-no-claude-code', data: '2026-12-30', assunto: 'Ferramentas', titulo: 'Claude Code passa a usar os modelos Opus 5.6 e Sonnet 5.6 como padrão',
     resumo: 'A mudança veio na versão 2.1.354, de 21 de dezembro, e vale para a maioria dos planos.',
     corpo: `<p>O Claude Code, agente de programação da Anthropic, trocou os modelos que usa por padrão. A versão 2.1.354, de 21 de dezembro de 2026, incluiu o Claude Opus 5.6 e o Claude Sonnet 5.6, que passam a ser os modelos padrão das suas famílias na maioria dos planos.</p>
